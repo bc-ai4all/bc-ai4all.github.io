@@ -6,6 +6,20 @@
 
 ---
 
+## Day 26: Monday, December 2, 2026
+
+### Day 26: In class
+
+- Complete [FP1: Final Project Proposal](https://docs.google.com/document/d/1L7EQfdBVLS5VcNBM1zGxCtdphej6dZX7Xd8ps0tRkCs/edit?usp=sharing)
+- Create and share an entire Google folder for your project.
+- Use [https://www.kaggle.com/](https://www.kaggle.com/) for your data set(s) and to explore the data set(s) you will be using for your final project.
+
+### Day 26: Outside of class
+
+- Study for exam E2 which is next time, Wednesday, December 4.
+
+## Enjoy the long Thanksgiving Break!
+
 ## Day 25: Wednesday, November 18, 2026
 
 ### Day 25: In class
@@ -19,7 +33,7 @@
 
 ### Day 25: Outside of class
 
-- Enjoy your Thanksgiving Break, homework-free!
+- Enjoy your Thanksgiving Break, homework-free and/or study or exam E2 which is Wednesday, December 4.
 
 ---
 
