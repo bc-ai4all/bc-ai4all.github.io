@@ -16,7 +16,12 @@
 
 ### Day 26: Outside of class
 
-- Study for exam E2 which is next time, Wednesday, December 4.
+- Study for exam E2 which is next time, Wednesday, December 2.
+- Topics on Exam E2:
+  - Elements of AI - Chapters 4 - 6
+  - AI for All - Chapters 5 and 6
+  - A11 - A19
+  - T09 to T15
 
 ## Enjoy the long Thanksgiving Break!
 
