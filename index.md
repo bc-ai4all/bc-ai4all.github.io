@@ -6,7 +6,17 @@
 
 ---
 
-## Day 26: Monday, December 2, 2026
+## Day 27: Wednesday, December 2, 2026
+
+### Day 27: In class
+
+- Exam E2
+
+### Day 27: Outside of class
+
+- Continue to work on your final project, which you will present during our final exam period on Friday, December 11, 2026 at 11:45 am.
+
+## Day 26: Monday, November 30, 2026
 
 ### Day 26: In class
 
